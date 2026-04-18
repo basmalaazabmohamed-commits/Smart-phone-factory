@@ -1,0 +1,45 @@
+# Build outputs
+bin/
+build/
+Build/
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.o
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.log
+
+# Visual Studio / MSVC
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.ipch
+*.tlog
+*.lastbuildstate
+
+# Qt Creator / qmake / CMake leftovers
+*.pro.user
+*.pro.user.*
+*.qbs.user
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+Makefile
+
+# Generated Qt files
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# OS files
+.DS_Store
+Thumbs.db
